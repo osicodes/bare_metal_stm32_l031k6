@@ -1,0 +1,7 @@
+-DUSE_HAL_DRIVER
+-DSTM32L031xx
+-Iblink_bare_metal/Drivers/CMSIS/Device/ST/STM32L0xx/Include
+-Iblink_bare_metal/Inc
+-Iblink_bare_metal/Drivers/STM32L0xx_HAL_Driver/Inc
+-Iblink_bare_metal/Drivers/CMSIS/Include
+-Iblink_bare_metal/Src
