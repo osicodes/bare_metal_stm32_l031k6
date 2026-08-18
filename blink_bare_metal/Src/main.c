@@ -1,3 +1,8 @@
+// https://github.com/orgs/STMicroelectronics/repositories
+// This is for WOKWI -> in STM32CubeMX under Poject Manager->Toolchain/IDE, STM32CubeIDE was selected because this
+// code is to be compiled in WOKWI.
+// To compile with an external editor like ZED or Vscode, select CMAKE under Poject Manager->Toolchain/IDE.
+
 /* USER CODE BEGIN Header */
 /**
   ******************************************************************************
