@@ -1,2 +1,2 @@
-# bare_metal_stm32_l031k6
-STM32 L031K6 bare metal embedded programming
+# stm32_l031k6_hal
+STM32 L031K6 hal embedded programming
