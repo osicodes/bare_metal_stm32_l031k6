@@ -1,5 +1,5 @@
-# bare_metal_stm32_l031k6
-STM32 L031K6 bare metal embedded programming
+# stm32_l031k6_hal
+STM32 L031K6 hal embedded programming
 
 This code is for WOKWI simulator annd it uses HAL (Hardware Abstraction Layer) --- In STM32CubeMX under Poject Manager->Toolchain/IDE, STM32CubeIDE was selected because this code is to be compiled in WOKWI.
 
